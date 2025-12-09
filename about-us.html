@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Senior Wellness Hub - Helping seniors with Medicare, retirement planning, and lifestyle guidance">
+    <meta name="theme-color" content="#0B5A7D">
+    <title>About Us - Senior Wellness Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0B5A7D;
+            --primary-light: #1B7FA5;
+            --secondary: #2D8D6F;
+            --accent: #E8F1F5;
+            --white: #FFFFFF;
+            --gray-light: #F5F7FA;
+            --gray-dark: #4A5568;
+            --text-dark: #2D3748;
+            --border-color: #E2E8F0;
+            --shadow: 0 4px 12px rgba(11, 90, 125, 0.1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-size: 18px;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+        }
+
+        header {
+            background-color: var(--white);
+            border-bottom: 2px solid var(--primary);
+            box-shadow: var(--shadow);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 1rem;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .mission {
+            background-color: var(--accent);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--secondary);
+            margin: 2rem 0;
+        }
+
+        .values {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .value-box {
+            background-color: var(--gray-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-top: 4px solid var(--primary);
+        }
+
+        .value-box h3 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 0.75rem;
+        }
+
+        .value-box p {
+            font-size: 1rem;
+            color: var(--gray-dark);
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 2rem 1.5rem;
+            text-align: center;
+            margin-top: 3rem;
+            font-size: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            main {
+                padding: 1.5rem;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+            }
+
+            body {
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.4rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+        }
+
+        button:focus-visible, a:focus-visible {
+            outline: 3px solid var(--secondary);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Senior Wellness Hub</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sign-in.html">Sign In</a></li>
+                <li><a href="contact-us.html">Contact</a></li>
+                <li><a href="privacy-policy.html">Privacy</a></li>
+                <li><a href="terms.html">Terms</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>About Senior Wellness Hub</h1>
+
+        <div class="mission">
+            <h2>Our Mission</h2>
+            <p>Senior Wellness Hub is dedicated to empowering seniors aged 65 and older with trustworthy, practical information about Medicare enrollment, retirement planning, affordable housing, and healthy aging. We believe every senior deserves access to clear, jargon-free guidance to make informed decisions about their healthcare, finances, and lifestyle.</p>
+        </div>
+
+        <h2>Who We Are</h2>
+        <p>Founded in 2025, Senior Wellness Hub brings together healthcare professionals, retirement specialists, and senior advocates to create a comprehensive resource center. Our team understands the unique challenges seniors face navigating complex healthcare systems and planning for their best years ahead.</p>
+
+        <h2>What We Offer</h2>
+        <p>Our platform provides detailed, easy-to-understand information on:</p>
+        <ul style="margin-left: 1.5rem; margin-bottom: 1rem;">
+            <li style="font-size: 1.1rem; margin-bottom: 0.5rem;"><strong>Medicare Plans:</strong> Part A, Part B, Advantage Plans, Medigap, and Part D coverage options</li>
+            <li style="font-size: 1.1rem; margin-bottom: 0.5rem;"><strong>Retirement Destinations:</strong> Best places to retire with cost comparisons and lifestyle information</li>
+            <li style="font-size: 1.1rem; margin-bottom: 0.5rem;"><strong>Housing Solutions:</strong> Independent living, assisted living, and affordable senior housing options</li>
+            <li style="font-size: 1.1rem; margin-bottom: 0.5rem;"><strong>Social Connection:</strong> Guides to Facebook groups, senior dating websites, and online communities</li>
+            <li style="font-size: 1.1rem; margin-bottom: 0.5rem;"><strong>Health & Wellness:</strong> Nutrition guides, travel planning, and healthy aging tips</li>
+        </ul>
+
+        <h2>Our Values</h2>
+        <div class="values">
+            <div class="value-box">
+                <h3>Accessibility</h3>
+                <p>Large fonts, high contrast colors, and mobile-friendly design ensure our content is easy to read and navigate.</p>
+            </div>
+            <div class="value-box">
+                <h3>Trust</h3>
+                <p>We provide accurate, verified information from reputable sources without hidden agendas or conflicts of interest.</p>
+            </div>
+            <div class="value-box">
+                <h3>Clarity</h3>
+                <p>We explain complex topics in plain language, breaking down government programs and healthcare options.</p>
+            </div>
+            <div class="value-box">
+                <h3>Community</h3>
+                <p>We believe in the power of connection and help seniors find their community online and in their local areas.</p>
+            </div>
+        </div>
+
+        <h2>Looking Forward</h2>
+        <p>We're committed to continuously expanding our resources and staying current with Medicare changes, policy updates, and emerging trends in senior living. Your feedback helps us improve and better serve the senior community.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Senior Wellness Hub. All rights reserved.</p>
+    </footer>
+</body>
+</html>
